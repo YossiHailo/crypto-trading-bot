@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-15",
+  "timezone": "Asia/Jerusalem",
+  "window": {
+    "from_utc": "2026-12-14T22:00:00+00:00",
+    "to_utc": "2026-12-15T22:00:00+00:00",
+    "complete_day": true
+  },
+  "uptime": {
+    "checks_ran": 100,
+    "checks_expected": 96,
+    "coverage_pct": 100.0,
+    "downtime_minutes": 0,
+    "gaps": [],
+    "last_check": "2026-12-15T21:45:04.711688+00:00"
+  },
+  "account": {
+    "start": 1179.712405984546,
+    "end": 1179.712405984546,
+    "deposited_today": 0,
+    "deposited_total": 1200.0,
+    "change": 0.0,
+    "change_pct": 0.0,
+    "low": 1179.712405984546,
+    "high": 1179.712405984546,
+    "baseline": 1200.0,
+    "since_start": -20.287594015454033,
+    "since_start_pct": -1.690632834621164,
+    "drawdown_from_peak_pct": 0.0,
+    "cash_end": 1179.712405984546,
+    "paused": false,
+    "halted_reason": null
+  },
+  "trades": {
+    "opened": 0,
+    "closed": 0,
+    "wins": 0,
+    "pnl": 0,
+    "closed_list": [],
+    "opened_list": [],
+    "open_at_end": []
+  },
+  "decisions": {
+    "total": 500,
+    "by_reason": {
+      "אין אות": 381,
+      "אות ירידה, מכירה בחסר כבויה": 119
+    }
+  },
+  "coins": {
+    "BTC/USDT": {
+      "checks": 100,
+      "signals": {
+        "HOLD": 83,
+        "SELL": 17
+      },
+      "price_first": 46405.38,
+      "price_last": 45287.59,
+      "price_low": 43717.55,
+      "price_high": 46405.38,
+      "move_pct": -2.41,
+      "trend_at_end": "down",
+      "buy_trigger_at_end": 48745.12,
+      "exit_level_at_end": 43675.0,
+      "closest_to_buy_trigger_pct": null,
+      "exit_signals": 0,
+      "last_reasoning": "Technical signal is HOLD. Technical HOLD confidence 0.00."
+    },
+    "ETH/USDT": {
+      "checks": 100,
+      "signals": {
+        "HOLD": 66,
+        "SELL": 34
+      },
+      "price_first": 1424.97,
+      "price_last": 1405.85,
+      "price_low": 1357.05,
+      "price_high": 1424.97,
+      "move_pct": -1.34,
+      "trend_at_end": "down",
+      "buy_trigger_at_end": 1497.8,
+      "exit_level_at_end": 1351.2,
+      "closest_to_buy_trigger_pct": null,
+      "exit_signals": 0,
+      "last_reasoning": "Technical signal is HOLD. Technical HOLD confidence 0.00."
+    },
+    "SOL/USDT": {
+      "checks": 100,
+      "signals": {
+        "HOLD": 83,
+        "SELL": 17
+      },
+      "price_first": 56.61,
+      "price_last": 55.76,
+      "price_low": 54.81,
+      "price_high": 56.61,
+      "move_pct": -1.5,
+      "trend_at_end": "down",
+      "buy_trigger_at_end": 58.71,
+      "exit_level_at_end": 54.62,
+      "closest_to_buy_trigger_pct": null,
+      "exit_signals": 0,
+      "last_reasoning": "Technical signal is HOLD. Technical HOLD confidence 0.00."
+    },
+    "BNB/USDT": {
+      "checks": 100,
+      "signals": {
+        "HOLD": 83,
+        "SELL": 17
+      },
+      "price_first": 440.56,
+      "price_last": 437.41,
+      "price_low": 418.94,
+      "price_high": 440.56,
+      "move_pct": -0.71,
+      "trend_at_end": "down",
+      "buy_trigger_at_end": 460.0,
+      "exit_level_at_end": 417.57,
+      "closest_to_buy_trigger_pct": null,
+      "exit_signals": 0,
+      "last_reasoning": "Technical signal is HOLD. Technical HOLD confidence 0.00."
+    },
+    "XRP/USDT": {
+      "checks": 100,
+      "signals": {
+        "HOLD": 66,
+        "SELL": 34
+      },
+      "price_first": 0.7605,
+      "price_last": 0.7555,
+      "price_low": 0.7342,
+      "price_high": 0.7605,
+      "move_pct": -0.66,
+      "trend_at_end": "down",
+      "buy_trigger_at_end": 0.7949,
+      "exit_level_at_end": 0.732,
+      "closest_to_buy_trigger_pct": null,
+      "exit_signals": 0,
+      "last_reasoning": "Technical signal is HOLD. Technical HOLD confidence 0.00."
+    }
+  },
+  "sentiment": {
+    "min": -0.95,
+    "max": -0.325,
+    "avg": -0.691
+  },
+  "warnings": [],
+  "warning_count": 0,
+  "cumulative": {
+    "running_since": "2026-11-11T00:15:05.272526+00:00",
+    "days_running": 34.9,
+    "trades": 2,
+    "wins": 0,
+    "pnl": -20.29,
+    "checks_total": 3503
+  },
+  "arena": {
+    "champion": "trend",
+    "standings": [
+      {
+        "strategy": "rsi_dip",
+        "label_he": "קנייה בירידה זמנית",
+        "status": "active",
+        "equity": 1200.0,
+        "deposits": 1200.0,
+        "true_profit": 0.0,
+        "true_profit_pct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "champion": false
+      },
+      {
+        "strategy": "trend_fast",
+        "label_he": "מעקב מגמה מהיר",
+        "status": "active",
+        "equity": 1194.1,
+        "deposits": 1200.0,
+        "true_profit": -5.9,
+        "true_profit_pct": -0.004914556180168953,
+        "trades": 1,
+        "wins": 0,
+        "champion": false
+      },
+      {
+        "strategy": "trend",
+        "label_he": "מעקב מגמה",
+        "status": "active",
+        "equity": 1189.52,
+        "deposits": 1200.0,
+        "true_profit": -10.48,
+        "true_profit_pct": -0.00873244919730098,
+        "trades": 1,
+        "wins": 0,
+        "champion": true
+      },
+      {
+        "strategy": "macd_trend",
+        "label_he": "מומנטום MACD",
+        "status": "active",
+        "equity": 1182.39,
+        "deposits": 1200.0,
+        "true_profit": -17.61,
+        "true_profit_pct": -0.014675167122966286,
+        "trades": 3,
+        "wins": 0,
+        "champion": false
+      },
+      {
+        "strategy": "ema_cross",
+        "label_he": "חציית ממוצעים",
+        "status": "active",
+        "equity": 1177.75,
+        "deposits": 1200.0,
+        "true_profit": -22.25,
+        "true_profit_pct": -0.018540774245917456,
+        "trades": 2,
+        "wins": 0,
+        "champion": false
+      },
+      {
+        "strategy": "bb_squeeze",
+        "label_he": "פריצה אחרי שקט",
+        "status": "active",
+        "equity": 1110.49,
+        "deposits": 1200.0,
+        "true_profit": -89.51,
+        "true_profit_pct": -0.07459329507261638,
+        "trades": 13,
+        "wins": 0,
+        "champion": false
+      },
+      {
+        "strategy": "legacy",
+        "label_he": "השיטה המקורית",
+        "status": "eliminated",
+        "equity": 1077.03,
+        "deposits": 1200.0,
+        "true_profit": -122.97,
+        "true_profit_pct": -0.10247097756532943,
+        "trades": 13,
+        "wins": 0,
+        "champion": false
+      }
+    ],
+    "switches_today": [],
+    "eliminated": [
+      "legacy"
+    ]
+  }
+}
